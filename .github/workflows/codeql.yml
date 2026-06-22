@@ -75,7 +75,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       # Python is set up explicitly so CodeQL's extractor sees the
       # same interpreter version we ship with (3.11). Without this,

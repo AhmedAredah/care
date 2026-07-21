@@ -30,7 +30,7 @@ classifiers = [
 ]
 dependencies = [
     "fastapi>=0.136.1",
-    "pillow>=12.2.0",
+    "pillow>=12.3.0",
     "pydantic>=2.13.4",
     "pypdfium2>=5.8.0",
     "pyyaml>=6.0.3",
